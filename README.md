@@ -505,3 +505,7 @@ Use this order for a full local run:
 #### Dashboard - Route Overview 2
 
 ![Dashboard Route Overview showing delay trends by route 2](screenshots/5_dashboard_route_overview_2.png)
+
+## License
+
+[MIT](LICENSE)
